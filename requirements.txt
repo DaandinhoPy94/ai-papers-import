@@ -1,0 +1,5 @@
+supabase
+lxml
+python-dotenv
+python-dateutil
+requests
